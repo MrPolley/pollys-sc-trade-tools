@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:14:55.822647+00:00",
+  "generated_at": "2026-11-29T08:23:41.286400+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -480,7 +480,7 @@
         {
           "name": "Medical Supplies",
           "price": 4401,
-          "stock": 563
+          "stock": 344
         }
       ],
       "sell": [
@@ -506,19 +506,19 @@
         },
         {
           "name": "Processed Food",
-          "price": 1400
+          "price": 1500
         },
         {
           "name": "Astatine",
-          "price": 3600
+          "price": 3300
         },
         {
           "name": "Nitrogen",
-          "price": 3500
+          "price": 3000
         },
         {
           "name": "Methane",
-          "price": 4100
+          "price": 3400
         }
       ]
     },
@@ -657,7 +657,7 @@
         {
           "name": "Scrap",
           "price": 2990,
-          "stock": 405
+          "stock": 1922
         },
         {
           "name": "Waste",
@@ -672,18 +672,18 @@
         {
           "name": "Nitrogen",
           "price": 2561,
-          "stock": 1173
+          "stock": 825
         },
         {
           "name": "Methane",
           "price": 3033,
-          "stock": 283
+          "stock": 412
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 5300
+          "price": 5600
         },
         {
           "name": "Distilled Spirits",
@@ -711,7 +711,7 @@
         },
         {
           "name": "Thermalfoam",
-          "price": 7400
+          "price": 6200
         },
         {
           "name": "Laranite",
@@ -723,7 +723,7 @@
         },
         {
           "name": "Hephaestanite",
-          "price": 4700
+          "price": 4800
         },
         {
           "name": "Agricium",
@@ -746,13 +746,13 @@
         {
           "name": "Laranite",
           "price": 7400,
-          "stock": 7
+          "stock": 199
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 4600
+          "price": 5500
         },
         {
           "name": "Distilled Spirits",
@@ -764,7 +764,7 @@
         },
         {
           "name": "Stims",
-          "price": 4900
+          "price": 5900
         },
         {
           "name": "Dolivine",
@@ -776,7 +776,7 @@
         },
         {
           "name": "Degnous Root",
-          "price": 63000
+          "price": 62000
         },
         {
           "name": "Aluminum",
@@ -848,7 +848,7 @@
         },
         {
           "name": "Thermalfoam",
-          "price": 6200
+          "price": 7000
         },
         {
           "name": "Hephaestanite",
@@ -860,7 +860,7 @@
         },
         {
           "name": "Agricium",
-          "price": 9900
+          "price": 10000
         },
         {
           "name": "Omnapoxy",
