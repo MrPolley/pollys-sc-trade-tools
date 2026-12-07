@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:05:30.098600+00:00",
+  "generated_at": "2026-12-07T14:51:03.158498+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -397,7 +397,7 @@
         {
           "name": "Waste",
           "price": 229,
-          "stock": 75
+          "stock": 65
         },
         {
           "name": "Recycled Material Composite",
@@ -407,7 +407,7 @@
         {
           "name": "Laranite",
           "price": 7400,
-          "stock": 32
+          "stock": 693
         }
       ],
       "sell": [
@@ -421,7 +421,7 @@
         },
         {
           "name": "Processed Food",
-          "price": 1500
+          "price": 1400
         },
         {
           "name": "Medical Supplies",
@@ -441,7 +441,7 @@
         },
         {
           "name": "Astatine",
-          "price": 3300
+          "price": 3600
         },
         {
           "name": "Construction Materials",
@@ -453,15 +453,15 @@
         },
         {
           "name": "Nitrogen",
-          "price": 3500
+          "price": 2900
         },
         {
           "name": "Methane",
-          "price": 4100
+          "price": 3400
         },
         {
           "name": "Omnapoxy",
-          "price": 4500
+          "price": 5000
         }
       ]
     },
@@ -1887,7 +1887,7 @@
         },
         {
           "name": "Medical Supplies",
-          "price": 5100
+          "price": 5500
         },
         {
           "name": "Agricium",
@@ -1915,7 +1915,7 @@
         },
         {
           "name": "Diamond",
-          "price": 7400
+          "price": 7700
         },
         {
           "name": "Laranite",
@@ -1939,7 +1939,7 @@
         },
         {
           "name": "Taranite",
-          "price": 27000
+          "price": 28000
         },
         {
           "name": "Quantainium",
@@ -1947,11 +1947,11 @@
         },
         {
           "name": "Hephaestanite",
-          "price": 5300
+          "price": 4700
         },
         {
           "name": "Bexalite",
-          "price": 28000
+          "price": 29000
         },
         {
           "name": "Copper",
@@ -2183,7 +2183,7 @@
         },
         {
           "name": "Ouratite",
-          "price": 45000
+          "price": 46000
         },
         {
           "name": "Sadaryx",
@@ -2196,12 +2196,12 @@
         {
           "name": "Agricium",
           "price": 8379,
-          "stock": 7
+          "stock": 173
         },
         {
           "name": "Construction Materials",
           "price": 8640,
-          "stock": 9
+          "stock": 56
         },
         {
           "name": "Corundum",
@@ -2266,12 +2266,12 @@
         {
           "name": "Beryl",
           "price": 15390,
-          "stock": 5
+          "stock": 20
         },
         {
           "name": "Iron",
           "price": 2349,
-          "stock": 356
+          "stock": 579
         }
       ],
       "sell": [
@@ -2337,7 +2337,7 @@
         },
         {
           "name": "Compboard",
-          "price": 34000
+          "price": 35000
         },
         {
           "name": "Copper",
@@ -2353,7 +2353,7 @@
         },
         {
           "name": "Diamond Laminate",
-          "price": 99000
+          "price": 98000
         },
         {
           "name": "Distilled Spirits",
@@ -2381,7 +2381,7 @@
         },
         {
           "name": "Gold",
-          "price": 28000
+          "price": 26000
         },
         {
           "name": "Golden Medmon",
@@ -2405,7 +2405,7 @@
         },
         {
           "name": "Iodine",
-          "price": 12000
+          "price": 11000
         },
         {
           "name": "Janalite",
@@ -2469,7 +2469,7 @@
         },
         {
           "name": "Ranta Dung",
-          "price": 39000
+          "price": 38000
         },
         {
           "name": "Revenant Tree Pollen",
@@ -2485,7 +2485,7 @@
         },
         {
           "name": "Scrap",
-          "price": 3600
+          "price": 3700
         },
         {
           "name": "Silicon",
@@ -2501,7 +2501,7 @@
         },
         {
           "name": "Stileron",
-          "price": 150000
+          "price": 140000
         },
         {
           "name": "Stims",
@@ -2569,7 +2569,7 @@
         },
         {
           "name": "Ouratite",
-          "price": 45000
+          "price": 46000
         },
         {
           "name": "Hydrogen",
@@ -4300,7 +4300,7 @@
         },
         {
           "name": "Recycled Material Composite",
-          "price": 7700
+          "price": 7500
         },
         {
           "name": "Scrap",
@@ -4897,22 +4897,22 @@
         {
           "name": "Distilled Spirits",
           "price": 1685,
-          "stock": 6000
+          "stock": 4739
         },
         {
           "name": "Hephaestanite",
           "price": 3966,
-          "stock": 250
+          "stock": 656
         },
         {
           "name": "Hydrogen",
           "price": 782,
-          "stock": 4841
+          "stock": 12000
         },
         {
           "name": "Medical Supplies",
           "price": 3971,
-          "stock": 122
+          "stock": 1
         },
         {
           "name": "Scrap",
@@ -4922,7 +4922,7 @@
         {
           "name": "Quartz",
           "price": 3891,
-          "stock": 336
+          "stock": 212
         },
         {
           "name": "Agricultural Supplies",
@@ -4998,15 +4998,15 @@
       "sell": [
         {
           "name": "Astatine",
-          "price": 3400
+          "price": 3700
         },
         {
           "name": "Chlorine",
-          "price": 1600
+          "price": 1900
         },
         {
           "name": "Copper",
-          "price": 4400
+          "price": 3600
         },
         {
           "name": "Degnous Root",
@@ -5030,7 +5030,7 @@
         },
         {
           "name": "Construction Materials",
-          "price": 11000
+          "price": 12000
         },
         {
           "name": "Aluminum",
@@ -5038,7 +5038,7 @@
         },
         {
           "name": "Corundum",
-          "price": 3400
+          "price": 4100
         },
         {
           "name": "Silicon",
