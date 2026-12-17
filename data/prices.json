@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:43:48.127711+00:00",
+  "generated_at": "2026-12-17T00:47:14.151955+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -412,7 +412,7 @@
         {
           "name": "Laranite",
           "price": 7400,
-          "stock": 526
+          "stock": 621
         }
       ],
       "sell": [
@@ -426,7 +426,7 @@
         },
         {
           "name": "Processed Food",
-          "price": 1500
+          "price": 1400
         },
         {
           "name": "Medical Supplies",
@@ -446,7 +446,7 @@
         },
         {
           "name": "Astatine",
-          "price": 3300
+          "price": 3700
         },
         {
           "name": "Construction Materials",
@@ -458,15 +458,15 @@
         },
         {
           "name": "Nitrogen",
-          "price": 3400
+          "price": 2900
         },
         {
           "name": "Methane",
-          "price": 4100
+          "price": 3400
         },
         {
           "name": "Omnapoxy",
-          "price": 4700
+          "price": 5000
         }
       ]
     },
@@ -662,7 +662,7 @@
         {
           "name": "Scrap",
           "price": 2990,
-          "stock": 606
+          "stock": 1500
         },
         {
           "name": "Waste",
@@ -677,18 +677,18 @@
         {
           "name": "Nitrogen",
           "price": 2561,
-          "stock": 522
+          "stock": 527
         },
         {
           "name": "Methane",
           "price": 3033,
-          "stock": 283
+          "stock": 524
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 4700
+          "price": 5600
         },
         {
           "name": "Distilled Spirits",
@@ -716,7 +716,7 @@
         },
         {
           "name": "Thermalfoam",
-          "price": 7300
+          "price": 5800
         },
         {
           "name": "Laranite",
@@ -724,7 +724,7 @@
         },
         {
           "name": "Astatine",
-          "price": 3500
+          "price": 3400
         },
         {
           "name": "Hephaestanite",
@@ -2722,7 +2722,7 @@
         {
           "name": "Aluminum",
           "price": 2584,
-          "stock": 711
+          "stock": 249
         },
         {
           "name": "Gold",
@@ -2732,7 +2732,7 @@
         {
           "name": "Hephaestanite",
           "price": 3303,
-          "stock": 450
+          "stock": 25
         },
         {
           "name": "Human Food Bars",
@@ -2747,7 +2747,7 @@
         {
           "name": "Stims",
           "price": 4467,
-          "stock": 341
+          "stock": 6
         }
       ],
       "sell": [
@@ -4591,7 +4591,7 @@
         },
         {
           "name": "Agricium",
-          "price": 10000
+          "price": 9900
         },
         {
           "name": "Borase",
@@ -4599,7 +4599,7 @@
         },
         {
           "name": "Laranite",
-          "price": 8500
+          "price": 9200
         },
         {
           "name": "Bexalite",
@@ -4635,7 +4635,7 @@
         },
         {
           "name": "Iron",
-          "price": 3300
+          "price": 3200
         }
       ]
     },
@@ -4907,17 +4907,17 @@
         {
           "name": "Hephaestanite",
           "price": 3966,
-          "stock": 341
+          "stock": 267
         },
         {
           "name": "Hydrogen",
           "price": 782,
-          "stock": 12000
+          "stock": 4610
         },
         {
           "name": "Medical Supplies",
           "price": 3971,
-          "stock": 41
+          "stock": 270
         },
         {
           "name": "Scrap",
@@ -5003,7 +5003,7 @@
       "sell": [
         {
           "name": "Astatine",
-          "price": 3100
+          "price": 3700
         },
         {
           "name": "Chlorine",
@@ -5027,7 +5027,7 @@
         },
         {
           "name": "Iron",
-          "price": 3400
+          "price": 3300
         },
         {
           "name": "Stims",
@@ -5035,15 +5035,15 @@
         },
         {
           "name": "Construction Materials",
-          "price": 12000
+          "price": 11000
         },
         {
           "name": "Aluminum",
-          "price": 4000
+          "price": 4300
         },
         {
           "name": "Corundum",
-          "price": 4000
+          "price": 4100
         },
         {
           "name": "Silicon",
