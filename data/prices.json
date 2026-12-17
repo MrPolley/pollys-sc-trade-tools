@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:35:02.509778+00:00",
+  "generated_at": "2026-12-17T23:25:15.134429+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -2600,12 +2600,12 @@
         {
           "name": "Tungsten",
           "price": 8265,
-          "stock": 8
+          "stock": 91
         },
         {
           "name": "Quartz",
           "price": 3705,
-          "stock": 6000
+          "stock": 5487
         },
         {
           "name": "Laranite",
@@ -3644,7 +3644,7 @@
         {
           "name": "Agricultural Supplies",
           "price": 1015,
-          "stock": 5397
+          "stock": 6000
         },
         {
           "name": "Human Food Bars",
@@ -3654,17 +3654,17 @@
         {
           "name": "Hydrogen",
           "price": 752,
-          "stock": 12000
+          "stock": 11828
         },
         {
           "name": "Methane",
           "price": 2745,
-          "stock": 1409
+          "stock": 2100
         },
         {
           "name": "Omnapoxy",
           "price": 3521,
-          "stock": 1050
+          "stock": 13
         }
       ],
       "sell": [
@@ -4907,32 +4907,32 @@
         {
           "name": "Hephaestanite",
           "price": 3966,
-          "stock": 207
+          "stock": 51
         },
         {
           "name": "Hydrogen",
           "price": 782,
-          "stock": 10483
+          "stock": 12000
         },
         {
           "name": "Medical Supplies",
           "price": 3971,
-          "stock": 81
+          "stock": 82
         },
         {
           "name": "Scrap",
           "price": 3172,
-          "stock": 1657
+          "stock": 2100
         },
         {
           "name": "Quartz",
           "price": 3891,
-          "stock": 1050
+          "stock": 130
         },
         {
           "name": "Agricultural Supplies",
           "price": 1031,
-          "stock": 6000
+          "stock": 5061
         },
         {
           "name": "Quantum Fuel",
@@ -5011,7 +5011,7 @@
         },
         {
           "name": "Copper",
-          "price": 4700
+          "price": 3600
         },
         {
           "name": "Degnous Root",
@@ -5027,7 +5027,7 @@
         },
         {
           "name": "Iron",
-          "price": 3300
+          "price": 4000
         },
         {
           "name": "Stims",
@@ -5035,19 +5035,19 @@
         },
         {
           "name": "Construction Materials",
-          "price": 11000
+          "price": 12000
         },
         {
           "name": "Aluminum",
-          "price": 4300
+          "price": 3700
         },
         {
           "name": "Corundum",
-          "price": 4100
+          "price": 3800
         },
         {
           "name": "Silicon",
-          "price": 2300
+          "price": 2600
         },
         {
           "name": "Tungsten",
