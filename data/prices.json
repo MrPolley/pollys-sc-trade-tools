@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:58:37.189027+00:00",
+  "generated_at": "2026-12-18T16:41:54.743252+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -677,18 +677,18 @@
         {
           "name": "Nitrogen",
           "price": 2561,
-          "stock": 643
+          "stock": 421
         },
         {
           "name": "Methane",
           "price": 3033,
-          "stock": 1844
+          "stock": 1930
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 4700
+          "price": 5600
         },
         {
           "name": "Distilled Spirits",
@@ -716,7 +716,7 @@
         },
         {
           "name": "Thermalfoam",
-          "price": 7800
+          "price": 7500
         },
         {
           "name": "Laranite",
@@ -724,7 +724,7 @@
         },
         {
           "name": "Astatine",
-          "price": 3400
+          "price": 3900
         },
         {
           "name": "Hephaestanite",
@@ -751,13 +751,13 @@
         {
           "name": "Laranite",
           "price": 7400,
-          "stock": 61
+          "stock": 2007
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 5100
+          "price": 5500
         },
         {
           "name": "Distilled Spirits",
@@ -849,15 +849,15 @@
         },
         {
           "name": "Construction Materials",
-          "price": 12000
+          "price": 13000
         },
         {
           "name": "Thermalfoam",
-          "price": 6300
+          "price": 7000
         },
         {
           "name": "Hephaestanite",
-          "price": 5500
+          "price": 4500
         },
         {
           "name": "Nitrogen",
@@ -2600,12 +2600,12 @@
         {
           "name": "Tungsten",
           "price": 8265,
-          "stock": 91
+          "stock": 111
         },
         {
           "name": "Quartz",
           "price": 3705,
-          "stock": 5487
+          "stock": 1815
         },
         {
           "name": "Laranite",
@@ -4857,7 +4857,7 @@
         },
         {
           "name": "Quartz",
-          "price": 5500
+          "price": 4900
         },
         {
           "name": "Tungsten",
