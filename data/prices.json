@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:06:27.861869+00:00",
+  "generated_at": "2026-12-22T11:07:38.644635+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -1385,7 +1385,7 @@
         {
           "name": "Helium",
           "price": 772,
-          "stock": 6188
+          "stock": 11343
         },
         {
           "name": "Waste",
@@ -1395,12 +1395,12 @@
         {
           "name": "Copper",
           "price": 3198,
-          "stock": 1474
+          "stock": 511
         },
         {
           "name": "Aluminum",
           "price": 3285,
-          "stock": 2486
+          "stock": 1213
         },
         {
           "name": "Potassium",
@@ -1415,12 +1415,12 @@
         {
           "name": "Chlorine",
           "price": 1162,
-          "stock": 2488
+          "stock": 6000
         },
         {
           "name": "Fluorine",
           "price": 1090,
-          "stock": 1487
+          "stock": 6000
         },
         {
           "name": "Hydrogen Fuel",
@@ -1485,12 +1485,12 @@
         {
           "name": "Scrap",
           "price": 3109,
-          "stock": 1008
+          "stock": 1588
         },
         {
           "name": "Hydrogen",
           "price": 800,
-          "stock": 9845
+          "stock": 4143
         }
       ],
       "sell": [
@@ -1516,7 +1516,7 @@
         },
         {
           "name": "Agricultural Supplies",
-          "price": 1400
+          "price": 1200
         },
         {
           "name": "Amioshi Plague",
@@ -1540,7 +1540,7 @@
         },
         {
           "name": "Iodine",
-          "price": 11000
+          "price": 13000
         },
         {
           "name": "Prota",
@@ -1572,7 +1572,7 @@
         },
         {
           "name": "Steel",
-          "price": 2000
+          "price": 1900
         },
         {
           "name": "Quartz",
@@ -2217,12 +2217,12 @@
         {
           "name": "Agricium",
           "price": 8379,
-          "stock": 0
+          "stock": 283
         },
         {
           "name": "Construction Materials",
           "price": 8640,
-          "stock": 27
+          "stock": 2
         },
         {
           "name": "Corundum",
@@ -2287,7 +2287,7 @@
         {
           "name": "Beryl",
           "price": 15390,
-          "stock": 19
+          "stock": 2
         },
         {
           "name": "Iron",
@@ -3488,7 +3488,7 @@
         {
           "name": "Agricium",
           "price": 6840,
-          "stock": 289
+          "stock": 93
         },
         {
           "name": "Human Food Bars",
@@ -3498,12 +3498,12 @@
         {
           "name": "Hydrogen",
           "price": 752,
-          "stock": 12000
+          "stock": 11248
         },
         {
           "name": "Nitrogen",
           "price": 2242,
-          "stock": 2100
+          "stock": 387
         }
       ],
       "sell": [
@@ -3537,7 +3537,7 @@
         },
         {
           "name": "DynaFlex",
-          "price": 1800
+          "price": 2000
         },
         {
           "name": "E'tam",
@@ -3573,7 +3573,7 @@
         },
         {
           "name": "Pressurized Ice",
-          "price": 5200
+          "price": 5000
         },
         {
           "name": "Processed Food",
@@ -3605,7 +3605,7 @@
         },
         {
           "name": "Steel",
-          "price": 2500
+          "price": 2400
         },
         {
           "name": "Stims",
