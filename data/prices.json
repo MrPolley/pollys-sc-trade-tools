@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:49:44.499190+00:00",
+  "generated_at": "2026-12-24T00:00:21.545250+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -195,7 +195,7 @@
         {
           "name": "Scrap",
           "price": 3109,
-          "stock": 233
+          "stock": 2100
         },
         {
           "name": "Recycled Material Composite",
@@ -210,12 +210,12 @@
         {
           "name": "Copper",
           "price": 3198,
-          "stock": 346
+          "stock": 385
         },
         {
           "name": "Quartz",
           "price": 3563,
-          "stock": 398
+          "stock": 59
         },
         {
           "name": "Agricultural Supplies",
@@ -225,17 +225,17 @@
         {
           "name": "DynaFlex",
           "price": 1716,
-          "stock": 3000
+          "stock": 1396
         },
         {
           "name": "Ammonia",
           "price": 783,
-          "stock": 11428
+          "stock": 12000
         },
         {
           "name": "Pressurized Ice",
           "price": 4536,
-          "stock": 268
+          "stock": 1050
         },
         {
           "name": "Ship Ammunition - Size 1",
@@ -662,7 +662,7 @@
         {
           "name": "Scrap",
           "price": 2990,
-          "stock": 117
+          "stock": 2100
         },
         {
           "name": "Waste",
@@ -677,18 +677,18 @@
         {
           "name": "Nitrogen",
           "price": 2561,
-          "stock": 245
+          "stock": 39
         },
         {
           "name": "Methane",
           "price": 3033,
-          "stock": 285
+          "stock": 0
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 4700
+          "price": 5600
         },
         {
           "name": "Distilled Spirits",
@@ -716,7 +716,7 @@
         },
         {
           "name": "Thermalfoam",
-          "price": 6100
+          "price": 6700
         },
         {
           "name": "Laranite",
@@ -724,11 +724,11 @@
         },
         {
           "name": "Astatine",
-          "price": 3400
+          "price": 3300
         },
         {
           "name": "Hephaestanite",
-          "price": 4800
+          "price": 4600
         },
         {
           "name": "Agricium",
@@ -1613,37 +1613,37 @@
         {
           "name": "Scrap",
           "price": 3109,
-          "stock": 2100
+          "stock": 1541
         },
         {
           "name": "Waste",
           "price": 189,
-          "stock": 95392
+          "stock": 100000
         },
         {
           "name": "Hephaestanite",
           "price": 4453,
-          "stock": 479
+          "stock": 845
         },
         {
           "name": "Silicon",
           "price": 1964,
-          "stock": 1239
+          "stock": 103
         },
         {
           "name": "Corundum",
           "price": 3015,
-          "stock": 39
+          "stock": 503
         },
         {
           "name": "Titanium",
           "price": 7681,
-          "stock": 1202
+          "stock": 5588
         },
         {
           "name": "Carbon",
           "price": 283,
-          "stock": 21523
+          "stock": 22225
         },
         {
           "name": "Ship Ammunition - Size 1",
@@ -1709,7 +1709,7 @@
       "sell": [
         {
           "name": "Stims",
-          "price": 5100
+          "price": 5700
         },
         {
           "name": "Audio-Visual Equipment",
@@ -1733,7 +1733,7 @@
         },
         {
           "name": "Copper",
-          "price": 3800
+          "price": 3900
         },
         {
           "name": "Dolivine",
@@ -1757,7 +1757,7 @@
         },
         {
           "name": "Ammonia",
-          "price": 930
+          "price": 1000
         },
         {
           "name": "DynaFlex",
@@ -3635,7 +3635,7 @@
         {
           "name": "Dymantium",
           "price": 20758,
-          "stock": 33
+          "stock": 128
         },
         {
           "name": "Audio-Visual Equipment",
@@ -3651,7 +3651,7 @@
       "sell": [
         {
           "name": "Atlasium",
-          "price": 88000
+          "price": 92000
         },
         {
           "name": "Compboard",
@@ -4241,12 +4241,12 @@
         {
           "name": "Nitrogen",
           "price": 2439,
-          "stock": 1063
+          "stock": 2
         },
         {
           "name": "Stims",
           "price": 3886,
-          "stock": 743
+          "stock": 65
         },
         {
           "name": "Fluorine",
@@ -4293,7 +4293,7 @@
         },
         {
           "name": "Diamond",
-          "price": 7400
+          "price": 7200
         },
         {
           "name": "E'tam",
@@ -4325,7 +4325,7 @@
         },
         {
           "name": "Neon",
-          "price": 19000
+          "price": 18000
         },
         {
           "name": "Omnapoxy",
@@ -4345,7 +4345,7 @@
         },
         {
           "name": "Scrap",
-          "price": 3500
+          "price": 3600
         },
         {
           "name": "Silicon",
@@ -4397,12 +4397,12 @@
         {
           "name": "Scrap",
           "price": 3265,
-          "stock": 954
+          "stock": 338
         },
         {
           "name": "Methane",
           "price": 3312,
-          "stock": 17392
+          "stock": 18000
         },
         {
           "name": "Recycled Material Composite",
@@ -4427,7 +4427,7 @@
         {
           "name": "Recycled Material Composite",
           "price": 7587,
-          "stock": 12000
+          "stock": 11968
         },
         {
           "name": "Hydrogen Fuel",
@@ -4627,7 +4627,7 @@
         },
         {
           "name": "Agricium",
-          "price": 9400
+          "price": 10000
         },
         {
           "name": "Borase",
@@ -4635,7 +4635,7 @@
         },
         {
           "name": "Laranite",
-          "price": 8500
+          "price": 9200
         },
         {
           "name": "Bexalite",
@@ -4667,11 +4667,11 @@
         },
         {
           "name": "Aluminum",
-          "price": 3600
+          "price": 3700
         },
         {
           "name": "Iron",
-          "price": 3200
+          "price": 3300
         }
       ]
     },
