@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:29:54.678182+00:00",
+  "generated_at": "2026-12-24T21:07:33.369289+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -4943,32 +4943,32 @@
         {
           "name": "Hephaestanite",
           "price": 3966,
-          "stock": 305
+          "stock": 52
         },
         {
           "name": "Hydrogen",
           "price": 782,
-          "stock": 1019
+          "stock": 1947
         },
         {
           "name": "Medical Supplies",
           "price": 3971,
-          "stock": 1005
+          "stock": 53
         },
         {
           "name": "Scrap",
           "price": 3172,
-          "stock": 2100
+          "stock": 80
         },
         {
           "name": "Quartz",
           "price": 3891,
-          "stock": 444
+          "stock": 264
         },
         {
           "name": "Agricultural Supplies",
           "price": 1031,
-          "stock": 3475
+          "stock": 2482
         },
         {
           "name": "Quantum Fuel",
@@ -5047,7 +5047,7 @@
         },
         {
           "name": "Copper",
-          "price": 4100
+          "price": 3900
         },
         {
           "name": "Degnous Root",
@@ -5075,7 +5075,7 @@
         },
         {
           "name": "Aluminum",
-          "price": 3500
+          "price": 4100
         },
         {
           "name": "Corundum",
@@ -5083,7 +5083,7 @@
         },
         {
           "name": "Silicon",
-          "price": 2900
+          "price": 2400
         },
         {
           "name": "Tungsten",
@@ -5091,7 +5091,7 @@
         },
         {
           "name": "Carbon",
-          "price": 370
+          "price": 380
         },
         {
           "name": "Year of the Rat Envelope",
