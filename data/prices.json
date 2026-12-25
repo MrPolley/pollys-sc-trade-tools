@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:11:02.827553+00:00",
+  "generated_at": "2026-12-25T22:35:12.399331+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -662,7 +662,7 @@
         {
           "name": "Scrap",
           "price": 2990,
-          "stock": 2100
+          "stock": 673
         },
         {
           "name": "Waste",
@@ -682,13 +682,13 @@
         {
           "name": "Methane",
           "price": 3033,
-          "stock": 6
+          "stock": 64
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 4700
+          "price": 5500
         },
         {
           "name": "Distilled Spirits",
@@ -716,7 +716,7 @@
         },
         {
           "name": "Thermalfoam",
-          "price": 7300
+          "price": 5800
         },
         {
           "name": "Laranite",
@@ -724,11 +724,11 @@
         },
         {
           "name": "Astatine",
-          "price": 3900
+          "price": 3400
         },
         {
           "name": "Hephaestanite",
-          "price": 4800
+          "price": 4500
         },
         {
           "name": "Agricium",
@@ -751,13 +751,13 @@
         {
           "name": "Laranite",
           "price": 7400,
-          "stock": 496
+          "stock": 7
         }
       ],
       "sell": [
         {
           "name": "Medical Supplies",
-          "price": 5200
+          "price": 5000
         },
         {
           "name": "Distilled Spirits",
@@ -769,7 +769,7 @@
         },
         {
           "name": "Stims",
-          "price": 4900
+          "price": 5900
         },
         {
           "name": "Dolivine",
@@ -825,15 +825,15 @@
         },
         {
           "name": "E'tam",
-          "price": 26000
+          "price": 22000
         },
         {
           "name": "Neon",
-          "price": 19000
+          "price": 20000
         },
         {
           "name": "Altruciatoxin",
-          "price": 7100
+          "price": 6500
         },
         {
           "name": "WiDoW",
@@ -849,15 +849,15 @@
         },
         {
           "name": "Construction Materials",
-          "price": 13000
+          "price": 12000
         },
         {
           "name": "Thermalfoam",
-          "price": 6300
+          "price": 6500
         },
         {
           "name": "Hephaestanite",
-          "price": 4500
+          "price": 5600
         },
         {
           "name": "Nitrogen",
