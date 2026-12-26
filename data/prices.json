@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:35:12.399331+00:00",
+  "generated_at": "2026-12-26T02:47:42.092540+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -2754,7 +2754,7 @@
         {
           "name": "Aluminum",
           "price": 2584,
-          "stock": 126
+          "stock": 6
         },
         {
           "name": "Gold",
@@ -2764,7 +2764,7 @@
         {
           "name": "Hephaestanite",
           "price": 3303,
-          "stock": 194
+          "stock": 0
         },
         {
           "name": "Human Food Bars",
@@ -2779,7 +2779,7 @@
         {
           "name": "Stims",
           "price": 4467,
-          "stock": 138
+          "stock": 28
         }
       ],
       "sell": [
