@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:04:12.568589+00:00",
+  "generated_at": "2026-12-26T20:40:08.218062+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -2919,17 +2919,17 @@
         {
           "name": "Hydrogen",
           "price": 708,
-          "stock": 12000
+          "stock": 1513
         },
         {
           "name": "Methane",
           "price": 2745,
-          "stock": 610
+          "stock": 755
         },
         {
           "name": "Nitrogen",
           "price": 2242,
-          "stock": 418
+          "stock": 4
         },
         {
           "name": "Fluorine",
@@ -2939,17 +2939,17 @@
         {
           "name": "Distilled Spirits",
           "price": 1312,
-          "stock": 4063
+          "stock": 1295
         },
         {
           "name": "Stims",
           "price": 3886,
-          "stock": 3
+          "stock": 66
         },
         {
           "name": "Xa'Pyen",
           "price": 3149,
-          "stock": 58
+          "stock": 6
         },
         {
           "name": "Quantum Fuel",
@@ -3090,7 +3090,7 @@
         },
         {
           "name": "Recycled Material Composite",
-          "price": 7700
+          "price": 7600
         },
         {
           "name": "Scrap",
@@ -3488,7 +3488,7 @@
         {
           "name": "Agricium",
           "price": 6840,
-          "stock": 8
+          "stock": 3
         },
         {
           "name": "Human Food Bars",
@@ -3498,12 +3498,12 @@
         {
           "name": "Hydrogen",
           "price": 752,
-          "stock": 10611
+          "stock": 12000
         },
         {
           "name": "Nitrogen",
           "price": 2242,
-          "stock": 6
+          "stock": 1
         }
       ],
       "sell": [
@@ -3537,11 +3537,11 @@
         },
         {
           "name": "DynaFlex",
-          "price": 2100
+          "price": 2000
         },
         {
           "name": "E'tam",
-          "price": 23000
+          "price": 22000
         },
         {
           "name": "Helium",
@@ -3832,7 +3832,7 @@
         {
           "name": "Aluminum",
           "price": 2584,
-          "stock": 522
+          "stock": 4
         },
         {
           "name": "Ammonia",
@@ -3847,17 +3847,17 @@
         {
           "name": "Copper",
           "price": 2660,
-          "stock": 39
+          "stock": 91
         },
         {
           "name": "Silicon",
           "price": 1777,
-          "stock": 179
+          "stock": 116
         },
         {
           "name": "WiDoW",
           "price": 5929,
-          "stock": 233
+          "stock": 27
         },
         {
           "name": "Ship Ammunition - Size 2",
@@ -3951,7 +3951,7 @@
         },
         {
           "name": "DynaFlex",
-          "price": 1900
+          "price": 1800
         },
         {
           "name": "Fluorine",
@@ -4039,17 +4039,17 @@
         {
           "name": "DynaFlex",
           "price": 1603,
-          "stock": 3000
+          "stock": 1287
         },
         {
           "name": "Helium",
           "price": 727,
-          "stock": 678
+          "stock": 1200
         },
         {
           "name": "Mercury",
           "price": 715,
-          "stock": 10392
+          "stock": 10809
         },
         {
           "name": "Waste",
@@ -4119,7 +4119,7 @@
         {
           "name": "Iron",
           "price": 2480,
-          "stock": 527
+          "stock": 1
         }
       ],
       "sell": [
@@ -4231,7 +4231,7 @@
         {
           "name": "DynaFlex",
           "price": 1350,
-          "stock": 814
+          "stock": 2187
         },
         {
           "name": "Human Food Bars",
@@ -4341,11 +4341,11 @@
         },
         {
           "name": "Recycled Material Composite",
-          "price": 7700
+          "price": 7600
         },
         {
           "name": "Scrap",
-          "price": 3400
+          "price": 3600
         },
         {
           "name": "Silicon",
@@ -4917,7 +4917,7 @@
         },
         {
           "name": "Stileron",
-          "price": 140000
+          "price": 150000
         },
         {
           "name": "Medical Supplies",
