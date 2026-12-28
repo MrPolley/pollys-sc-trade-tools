@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:32:45.547143+00:00",
+  "generated_at": "2026-12-28T05:20:32.634943+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -1924,7 +1924,7 @@
         },
         {
           "name": "Laranite",
-          "price": 8500
+          "price": 8600
         },
         {
           "name": "Quartz",
@@ -1948,11 +1948,11 @@
         },
         {
           "name": "Quantainium",
-          "price": 140000
+          "price": 150000
         },
         {
           "name": "Hephaestanite",
-          "price": 4800
+          "price": 5200
         },
         {
           "name": "Bexalite",
@@ -2080,11 +2080,11 @@
         },
         {
           "name": "Dymantium",
-          "price": 23000
+          "price": 22000
         },
         {
           "name": "Fresh Food",
-          "price": 23000
+          "price": 24000
         },
         {
           "name": "Riccite",
@@ -2096,7 +2096,7 @@
         },
         {
           "name": "Audio-Visual Equipment",
-          "price": 30000
+          "price": 29000
         },
         {
           "name": "Golden Medmon",
@@ -2116,7 +2116,7 @@
         },
         {
           "name": "Stileron",
-          "price": 130000
+          "price": 140000
         },
         {
           "name": "Sunset Berries",
@@ -2217,12 +2217,12 @@
         {
           "name": "Agricium",
           "price": 8379,
-          "stock": 85
+          "stock": 29
         },
         {
           "name": "Construction Materials",
           "price": 8640,
-          "stock": 0
+          "stock": 43
         },
         {
           "name": "Corundum",
@@ -2292,7 +2292,7 @@
         {
           "name": "Iron",
           "price": 2349,
-          "stock": 113
+          "stock": 256
         }
       ],
       "sell": [
@@ -2322,7 +2322,7 @@
         },
         {
           "name": "Atlasium",
-          "price": 92000
+          "price": 91000
         },
         {
           "name": "Audio-Visual Equipment",
