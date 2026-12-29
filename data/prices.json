@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:30:58.023589+00:00",
+  "generated_at": "2026-12-29T07:56:14.178659+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -1380,7 +1380,7 @@
         {
           "name": "Helium",
           "price": 772,
-          "stock": 4906
+          "stock": 1369
         },
         {
           "name": "Waste",
@@ -1390,12 +1390,12 @@
         {
           "name": "Copper",
           "price": 3198,
-          "stock": 331
+          "stock": 496
         },
         {
           "name": "Aluminum",
           "price": 3285,
-          "stock": 6000
+          "stock": 2469
         },
         {
           "name": "Potassium",
@@ -1405,17 +1405,17 @@
         {
           "name": "Ammonia",
           "price": 783,
-          "stock": 4365
+          "stock": 12000
         },
         {
           "name": "Chlorine",
           "price": 1162,
-          "stock": 900
+          "stock": 1141
         },
         {
           "name": "Fluorine",
           "price": 1090,
-          "stock": 2282
+          "stock": 2221
         },
         {
           "name": "Hydrogen Fuel",
@@ -1480,12 +1480,12 @@
         {
           "name": "Scrap",
           "price": 3109,
-          "stock": 867
+          "stock": 1868
         },
         {
           "name": "Hydrogen",
           "price": 800,
-          "stock": 12000
+          "stock": 166
         }
       ],
       "sell": [
@@ -1511,11 +1511,11 @@
         },
         {
           "name": "Agricultural Supplies",
-          "price": 1500
+          "price": 1400
         },
         {
           "name": "Amioshi Plague",
-          "price": 25000
+          "price": 27000
         },
         {
           "name": "Aphorite",
@@ -1523,7 +1523,7 @@
         },
         {
           "name": "Astatine",
-          "price": 3300
+          "price": 3400
         },
         {
           "name": "Golden Medmon",
@@ -1535,7 +1535,7 @@
         },
         {
           "name": "Iodine",
-          "price": 13000
+          "price": 11000
         },
         {
           "name": "Prota",
@@ -1543,7 +1543,7 @@
         },
         {
           "name": "Ranta Dung",
-          "price": 36000
+          "price": 39000
         },
         {
           "name": "Stims",
@@ -1555,11 +1555,11 @@
         },
         {
           "name": "DynaFlex",
-          "price": 2500
+          "price": 2100
         },
         {
           "name": "Omnapoxy",
-          "price": 4800
+          "price": 5000
         },
         {
           "name": "Human Food Bars",
@@ -1571,7 +1571,7 @@
         },
         {
           "name": "Quartz",
-          "price": 4600
+          "price": 4700
         },
         {
           "name": "Silicon",
@@ -1608,7 +1608,7 @@
         {
           "name": "Scrap",
           "price": 3109,
-          "stock": 233
+          "stock": 1733
         },
         {
           "name": "Waste",
@@ -1618,17 +1618,17 @@
         {
           "name": "Hephaestanite",
           "price": 4453,
-          "stock": 292
+          "stock": 695
         },
         {
           "name": "Silicon",
           "price": 1964,
-          "stock": 992
+          "stock": 4108
         },
         {
           "name": "Corundum",
           "price": 3015,
-          "stock": 331
+          "stock": 182
         },
         {
           "name": "Titanium",
@@ -3131,7 +3131,7 @@
         {
           "name": "Helium",
           "price": 727,
-          "stock": 35713
+          "stock": 31186
         },
         {
           "name": "Potassium",
@@ -3141,12 +3141,12 @@
         {
           "name": "Pressurized Ice",
           "price": 4536,
-          "stock": 4500
+          "stock": 3860
         },
         {
           "name": "Silicon",
           "price": 1881,
-          "stock": 284
+          "stock": 1974
         },
         {
           "name": "Ship Decoy Countermeasures",
@@ -3242,7 +3242,7 @@
         },
         {
           "name": "Mercury",
-          "price": 1000
+          "price": 1100
         },
         {
           "name": "Methane",
@@ -3290,7 +3290,7 @@
         },
         {
           "name": "Fresh Food",
-          "price": 23000
+          "price": 24000
         },
         {
           "name": "Gasping Weevil Eggs",
