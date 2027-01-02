@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:50:55.396978+00:00",
+  "generated_at": "2027-01-02T08:52:21.061157+00:00",
   "source": "UEX API 2.0 (commodities_prices_all)",
   "stations": {
     "Everus Harbor": {
@@ -844,7 +844,7 @@
         },
         {
           "name": "Construction Materials",
-          "price": 13000
+          "price": 12000
         },
         {
           "name": "Thermalfoam",
@@ -882,12 +882,12 @@
         {
           "name": "Gold",
           "price": 26492,
-          "stock": 16
+          "stock": 57
         },
         {
           "name": "Scrap",
           "price": 2749,
-          "stock": 117
+          "stock": 1058
         },
         {
           "name": "Nitrogen",
@@ -2237,7 +2237,7 @@
         {
           "name": "Ship Ammunition - Size 1",
           "price": 6868,
-          "stock": 11992
+          "stock": 12000
         },
         {
           "name": "Ship Ammunition - Size 2",
@@ -2287,7 +2287,7 @@
         {
           "name": "Iron",
           "price": 2349,
-          "stock": 113
+          "stock": 271
         }
       ],
       "sell": [
@@ -5121,7 +5121,7 @@
         {
           "name": "Processed Food",
           "price": 1202,
-          "stock": 9774
+          "stock": 12000
         },
         {
           "name": "Hydrogen Fuel",
@@ -5215,7 +5215,7 @@
         },
         {
           "name": "Medical Supplies",
-          "price": 5200
+          "price": 5500
         },
         {
           "name": "Distilled Spirits",
@@ -5267,7 +5267,7 @@
         },
         {
           "name": "Bexalite",
-          "price": 29000
+          "price": 28000
         },
         {
           "name": "Hephaestanite",
@@ -5403,7 +5403,7 @@
         },
         {
           "name": "Dymantium",
-          "price": 23000
+          "price": 21000
         },
         {
           "name": "Fresh Food",
@@ -5471,7 +5471,7 @@
         },
         {
           "name": "Scrap",
-          "price": 3600
+          "price": 3500
         },
         {
           "name": "Neograph",
@@ -5515,7 +5515,7 @@
         },
         {
           "name": "Ouratite",
-          "price": 45000
+          "price": 46000
         },
         {
           "name": "Sadaryx",
